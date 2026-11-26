@@ -1,23 +1,26 @@
 # David Isaac Ohayon
 
-**Product Analytics & Data Science · Consumer Tech**
+**Product analytics · London**
 
-My background spans six years at TikTok and earlier experience at Dailymotion, working across consumer engagement, content discovery, growth and monetisation.
+### About
+I spent six years at TikTok, from programming content in France to leading
+monetisation and advertising analytics for EMEA. The common thread was using data to
+decide where effort and money should go: which creators to support, which markets to
+prioritise, and when to fix a problem before scaling a product.
 
-I'm now focusing more deeply on hands-on Product Analytics and Data Science, with particular interests in experimentation, causal inference, user behaviour and machine learning.
+Before that, I analysed audiences and ad inventory across 35 markets at Dailymotion,
+and co-founded an independent music label whose catalogue was later acquired.
 
-### Currently exploring
+I'm now going deeper into the technical side of product analytics: experiment design,
+causal inference, SQL and Python.
 
-**Statistics & experimentation:** hypothesis testing, experimental design, causal inference and product measurement.
+### Now
+- **Projects in progress:** a product experiment on KuaiRand short-video data and an
+  ad-incrementality readout on Criteo's uplift dataset, published here when complete.
+- **Studying:** probability (HarvardX STAT110), after Imperial College's Professional
+  Certificate in Data Analytics (2025).
 
-**Programming & analysis:** SQL, Python, pandas, scikit-learn and data visualisation.
-
-**Product questions:** engagement, retention, recommendation quality and understanding what genuinely improves user experiences.
-
-### Projects
-
-Independent product analytics and machine learning projects will be documented here as they become reproducible and ready to share.
-
-### Connect
+### Toolkit
+SQL · Python (pandas, scikit-learn) · Tableau · Excel
 
 [LinkedIn](https://www.linkedin.com/in/ohaydav/)

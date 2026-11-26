@@ -1,4 +1,4 @@
-# David Ohayon
+# David Isaac Ohayon
 
 **Product Analytics & Data Science · Consumer Tech**
 
